@@ -1,0 +1,13 @@
+{
+  "name": "Test Node",
+  "type": "n8n-nodes-base.set",
+  "typeVersion": 2,
+  "position": [300, 300],
+  "parameters": {
+    "values": {
+      "string": [
+        { "name": "hello", "value": "world" }
+      ]
+    }
+  }
+}
